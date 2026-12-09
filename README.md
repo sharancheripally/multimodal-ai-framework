@@ -1,0 +1,2 @@
+# Multimodal AI framework
+Ask questions about an image with a vision-language model, optionally transcribe an audio file using Whisper, and speak the answer locally. Install requirements, set OPENAI_API_KEY locally, and run python main.py --image photo.jpg. API calls require internet and may incur charges. Do not submit sensitive media without permission. No latency or accuracy benchmarks have been measured.
